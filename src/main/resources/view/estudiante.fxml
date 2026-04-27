@@ -18,8 +18,14 @@
         <TextField fx:id="txtTelefono" promptText="Teléfono del Tutor"/>
 
         <HBox spacing="10">
-            <Button text="Guardar" onAction="#accionGuardar" style="-fx-background-color: #2e7d32; -fx-text-fill: white;"/>
-            <Button text="Limpiar" onAction="#limpiar"/>
+            <Button text="Guardar" onAction="#accionGuardar"
+                    style="-fx-background-color: #2e7d32; -fx-text-fill: white; -fx-font-weight: bold; -fx-cursor: hand;"/>
+
+            <Button text="Actualizar" onAction="#handleActualizar"
+                    style="-fx-background-color: #0275d8; -fx-text-fill: white; -fx-font-weight: bold; -fx-cursor: hand;"/>
+
+            <Button text="Limpiar" onAction="#limpiar"
+                    style="-fx-background-color: #6c757d; -fx-text-fill: white; -fx-cursor: hand;"/>
         </HBox>
     </VBox>
 
